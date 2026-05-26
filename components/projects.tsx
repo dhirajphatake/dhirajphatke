@@ -64,18 +64,6 @@ const projects = [
     github: "https://github.com/dhirajphatake/Covid_Vaccine_Tracker_System",
     demo: "#",
   },
-  {
-    title: "Bug Tracking System",
-    type: "College Project",
-    projectCategory: "Master's Degree",
-    categoryIcon: GraduationCap,
-    description:
-      "Custom bug tracking and project management system with workflow automation. Integrates with popular CI/CD tools.",
-    image: "/bug-tracking-system.jpg",
-    technologies: ["Next.js", "PostgreSQL", "TypeScript", "REST API"],
-    github: "#",
-    demo: "#",
-  },
 ]
 
 export function Projects() {
