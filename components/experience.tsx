@@ -5,39 +5,21 @@ import { Briefcase, Clock } from "lucide-react"
 const experiences = [
   {
     title: "Software QA Automation Engineer",
-    company: "Tech Company",
+    company: "FDS Infotech Pvt Ltd, Pune",
     type: "Full-time",
-    period: "2022 - Present",
+    period: "2024 - Present",
     description:
       "Design and implement comprehensive test automation frameworks for web and mobile applications. Lead automation initiatives, reducing manual testing time by 60%. Collaborate with development teams to ensure quality throughout the SDLC.",
-    skills: ["Selenium", "Cypress", "Python", "JavaScript", "CI/CD", "API Testing"],
+    skills: ["Playwright", "JavaScript", "TypeScript", "CI/CD", "GitHub", "API Testing", "Agile", "Manual Testing", "Regression Testing", "Test Case Design", "Bug Tracking", "Integration Testing", "Unit Testing", "Cross-browser Testing"],
   },
   {
-    title: "QA Engineer",
-    company: "Software Solutions Inc",
+    title: "Web Developer",
+    company: "A2Z IT Hub, Ahilyanagar",
     type: "Full-time",
-    period: "2020 - 2022",
+    period: "2021 - 2022",
     description:
-      "Performed manual and automated testing for enterprise applications. Created and maintained test cases, performed regression testing, and contributed to the development of automation frameworks.",
-    skills: ["Manual Testing", "Selenium", "TestNG", "JIRA", "Postman", "SQL"],
-  },
-  {
-    title: "Junior Software Developer",
-    company: "Digital Agency",
-    type: "Part-time",
-    period: "2019 - 2020",
-    description:
-      "Developed web applications using React and Node.js. Collaborated with QA team to fix bugs and improve application quality. Gained valuable experience in full-stack development.",
-    skills: ["React", "Node.js", "JavaScript", "MongoDB", "Git"],
-  },
-  {
-    title: "QA Intern",
-    company: "Startup Company",
-    type: "Part-time",
-    period: "2018 - 2019",
-    description:
-      "Assisted in manual testing of web applications. Wrote test cases, performed exploratory testing, and reported bugs. Learned fundamentals of software testing and quality assurance.",
-    skills: ["Manual Testing", "Test Case Writing", "Bug Reporting", "Agile"],
+      "Web Developer at A2Z Infotech also known as A2Z IT Hub. Worked on Driving agency website and Nirmal Dairy website. Responsible for designing, developing, and maintaining websites using HTML, CSS, JavaScript, Bootstrap, JQuery, PHP, and MySQL. Collaborated with cross-functional teams to deliver high-quality web solutions that met client requirements.",
+    skills: ["HTML", "CSS", "JavaScript", "React", "Bootstrap", "JQuery", "PHP", "Postman", "SQL", "AJAX"],
   },
   {
     title: "Chegg Expert Prpoblem Solver",
@@ -45,17 +27,8 @@ const experiences = [
     type: "Remote",
     period: "2021 - Present",
     description:
-      "Online problem question solving platform",
-    skills: ["HTML"],
-  },
-  {
-    title: "Full Stack Developer Intern",
-    company: "A2Z IT Hub, Ahilyanagar",
-    type: "Intern",
-    period: "2021 - 2022",
-    description:
-      "Full Stack Developer at A2Z Infotech also known as A2Z IT Hub. Worked on Driving agency website and Nirmal Dairy",
-    skills: ["HTML", "CSS", "JavaScript", "BootStrap", "JQuery", "PHP", "MySQL"],
+      "Online problem question solving platform for students. Providing detailed explanations and step-by-step solutions to help students understand complex concepts and improve their academic performance.",
+    skills: [""],
   },
 ]
 

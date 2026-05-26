@@ -4,15 +4,15 @@ import { Badge } from "@/components/ui/badge"
 const skillCategories = [
   {
     title: "Test Automation",
-    skills: ["Selenium", "Cypress", "Playwright", "Jest", "Pytest", "TestNG", "Appium"],
+    skills: ["Playwright", "Cypress", "Selenium"],
   },
   {
     title: "Programming & Development",
-    skills: ["JavaScript", "Python", "TypeScript", "Java", "React", "Next.js", "Node.js"],
+    skills: ["JavaScript", "TypeScript", "HTML", "CSS", "Bootstrap", "React", "PHP", "MySQL", "Node.js"],
   },
   {
     title: "QA & Testing Tools",
-    skills: ["Postman", "JMeter", "Jenkins", "GitHub Actions", "Allure Reports", "BDD/Cucumber"],
+    skills: ["Postman", "JMeter", "Jenkins", "GitHub Actions", "Allure Reports", "BDD"],
   },
   {
     title: "Tools & Technologies",

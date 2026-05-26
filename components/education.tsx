@@ -3,20 +3,20 @@ import { GraduationCap, Calendar } from "lucide-react"
 
 const education = [
   {
-    degree: "Bachelor of Science in Computer Science",
-    institution: "University Name",
-    period: "2018 - 2022",
+    degree: "Master's of Computer Science",
+    institution: "Fergusson College, Pune",
+    period: "2022 - 2024",
     description:
-      "Graduated with honors. Focused on software engineering, algorithms, and web development. Active member of coding club and hackathon participant.",
-    achievements: ["GPA: 3.8/4.0", "Dean's List all semesters", "Winner of University Hackathon 2021"],
+      "Holding a Master's degree in Computer Science with a focus on software engineering. Graduated with honors, maintaining a strong GPA throughout the program. Actively participated in coding competitions and contributed to open-source projects.",
+    achievements: ["Graduated with honors", ],
   },
   {
-    degree: "High School Diploma",
-    institution: "High School Name",
-    period: "2014 - 2018",
+    degree: "Bachelor's Computer Science",
+    institution: "Savitribai Phule Pune University, Pune",
+    period: "2019 - 2022",
     description:
-      "Strong foundation in mathematics and sciences. Participated in various coding competitions and science fairs.",
-    achievements: ["Valedictorian", "National Honor Society Member", "Regional Coding Competition Winner"],
+      "Graduated with honors. Focused on software engineering, algorithms, and web development. Active member of coding club and hackathon participant.",
+    achievements: ["Graduated with honors", ],
   },
 ]
 
