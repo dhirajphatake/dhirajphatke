@@ -15,7 +15,7 @@ export function About() {
 
           <p className="text-lg text-muted-foreground leading-relaxed">
             Currently working as a QA Automation Engineer, I specialize in building scalable test automation frameworks
-            using tools like Selenium, Cypress, and Playwright. My software development background enables me to write
+            using tools like Playwright. My software development background enables me to write
             efficient, maintainable test scripts and contribute to the development process when needed.
           </p>
 

@@ -11,7 +11,7 @@ A modern professional portfolio website built with Next.js and Tailwind CSS feat
 
 ## Setup
 
-1. Install dependencies (done automatically via v0)
+1. Install dependencies
 
 2. The contact form currently uses a Server Action that logs submissions in preview mode
 

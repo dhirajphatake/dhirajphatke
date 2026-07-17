@@ -13,7 +13,7 @@ const projects = [
       "Free online tutorials for SDET, QA engineers, and automation testers with code examples and practice tests.",
     image: "/test-automation-framework-dashboard.jpg",
     technologies: ["HTML", "CSS", "JavaScript", "TypeScript", "CI/CD", "GitHub", "Next.js"],
-    github: "#",
+    github: "https://github.com/dhirajphatake",
     demo: "https://sdetqa.com/",
   },
   {
@@ -49,8 +49,8 @@ const projects = [
       "This project is designed to assist students in their pre-placement activities by providing a comprehensive platform for interview preparation, resume building, and skill development. It offers a range of resources and tools to help students enhance their employability and succeed in their job search.",
     image: "/test-management-dashboard.png",
     technologies: ["HTML", "CSS", "JavaScript", "JQuery", "PHP", "MySQL"],
-    github: "#",
-    demo: "#",
+    github: "https://github.com/dhirajphatake/dhirajphatke",
+    demo: "https://github.com/dhirajphatake/dhirajphatke",
   },
   {
     title: "Covid Vaccine Tracker System",
@@ -72,7 +72,7 @@ export function Projects() {
       <div className="max-w-6xl mx-auto">
         <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-center">Projects</h2>
         <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-          A collection of projects from my academic journey, client work, and personal learning
+          A collection of projects from my academic journey personal learning
         </p>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

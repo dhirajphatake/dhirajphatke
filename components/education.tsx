@@ -8,7 +8,7 @@ const education = [
     period: "2022 - 2024",
     description:
       "Holding a Master's degree in Computer Science with a focus on software engineering. Graduated with honors, maintaining a strong GPA throughout the program. Actively participated in coding competitions and contributed to open-source projects.",
-    achievements: ["Graduated with honors", ],
+    achievements: ["Graduated", ],
   },
   {
     degree: "Bachelor's Computer Science",
@@ -16,7 +16,7 @@ const education = [
     period: "2019 - 2022",
     description:
       "Graduated with honors. Focused on software engineering, algorithms, and web development. Active member of coding club and hackathon participant.",
-    achievements: ["Graduated with honors", ],
+    achievements: ["Graduated", ],
   },
 ]
 
