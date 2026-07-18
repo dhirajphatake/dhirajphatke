@@ -38,6 +38,19 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+          <script
+            type="text/javascript"
+            dangerouslySetInnerHTML={{
+              __html: `window.smartlook||(function(d) {
+                var o=smartlook=function(){ o.api.push(arguments)},h=d.getElementsByTagName('head')[0];
+                var c=d.createElement('script');o.api=new Array();c.async=true;c.type='text/javascript';
+                c.charset='utf-8';c.src='https://web-sdk.smartlook.com/recorder.js';h.appendChild(c);
+              })(document);
+              smartlook('init', '7e0ac82e771e075813cd6dd452468c7b8c06d3b1', { region: 'eu' });`,
+            }}
+          />
+      </head>
       <body className={`font-sans antialiased`}>
         {children}
         <Toaster />
